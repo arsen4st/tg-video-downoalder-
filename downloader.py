@@ -21,6 +21,10 @@ async def download_video(url: str) -> str:
         'quiet': True,
         'no_warnings': True,
         'geo_bypass': True,
+        'http_headers': {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+            'Referer': 'https://www.tiktok.com/',
+        },
     }
 
     loop = asyncio.get_running_loop()
